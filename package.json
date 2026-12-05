@@ -1,0 +1,29 @@
+{
+  "name": "qa-sprint-starter",
+  "version": "1.0.0",
+  "description": "Playwright + AI test generation + AI failure triage + GitHub Actions. The starter kit behind the Launch-Ready QA Sprint.",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "ai:generate": "tsx scripts/ai-generate-tests.ts",
+    "ai:triage": "tsx scripts/ai-triage.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "Harry Mai",
+  "license": "MIT",
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
